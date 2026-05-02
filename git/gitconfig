@@ -1,0 +1,21 @@
+[user]
+	name = Dmytro Humeniuk
+	email = madjoe2005@proton.me
+	signingkey = 980849B2E796FA68
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[core]
+	editor = code --wait
+	excludesfile = /home/dmytro/.gitignore_global
+[push]
+	autoSetupRemote = true
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[commit]
+	gpgsign = true
