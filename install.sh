@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-DOTFILES="$HOME/dotfiles"
+DOTFILES="$HOME/Projects/dotfiles"
 
 echo "Installing dotfiles from $DOTFILES..."
 

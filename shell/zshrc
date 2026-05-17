@@ -163,8 +163,8 @@ alias myip='curl -s https://api.ipify.org && echo'
 alias localip='ip a | grep "inet " | grep -v 127.0.0.1'
 
 # Quick navigation
-alias proj='cd ~/projects'
-alias dot='cd ~/dotfiles'
+alias proj='cd ~/Projects'
+alias dot='cd ~/Projects/dotfiles'
 
 # Microphone
 alias mute-mic='amixer set Capture nocap'
@@ -212,3 +212,13 @@ if [ -d "$FNM_PATH" ]; then
   export PATH="$FNM_PATH:$PATH"
   eval "$(fnm env --shell zsh)"
 fi
+export PATH="$HOME/.local/bin:$PATH"
+alias freeclaude="ANTHROPIC_AUTH_TOKEN=freecc ANTHROPIC_BASE_URL=http://localhost:8082 claude"
+eval "$(starship init zsh)"
+eval "$(zoxide init zsh)"
+
+export PATH=$PATH:/home/dmytro/.spicetify
+
+# Added by flyctl installer
+export FLYCTL_INSTALL="/home/dmytro/.fly"
+export PATH="$FLYCTL_INSTALL/bin:$PATH"
