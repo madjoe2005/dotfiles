@@ -1,0 +1,3 @@
+# bat — тема в тон Tokyo Night і стиль виводу
+--theme="Visual Studio Dark+"
+--style="numbers,changes,header"

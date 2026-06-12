@@ -7,7 +7,7 @@
 [pull]
 	rebase = true
 [core]
-	editor = code --wait
+	editor = codium --wait
 	excludesfile = /home/dmytro/.gitignore_global
 [push]
 	autoSetupRemote = true
